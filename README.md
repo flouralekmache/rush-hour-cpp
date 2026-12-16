@@ -19,7 +19,7 @@ Ce projet est une version moderne du célèbre jeu de logique **Rush Hour**, dé
 
 > 📥 Clonez le projet :  
 ```bash
-git clone https://github.com/nirminee/RushHourGame.git
+git clone https://github.com/flouralekmache/RushHourGame.git
 cd RushHourGame
 ```
 
